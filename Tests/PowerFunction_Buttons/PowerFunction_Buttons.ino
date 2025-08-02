@@ -43,7 +43,7 @@ void setup()
   }
 
   //Don't set PWRKILL (pin 7) or GNSS reset to low
-  for (int i = 0; i < 4; i++)
+  for (int i = 0; i < 7; i++)
   {
     if (i == 5 || i == 7)
       io.digitalWrite(i, HIGH);
@@ -78,25 +78,8 @@ void loop()
     }
     else if (incoming == 's')
     {
-
-
     }
-    //Don't touch 0, SW1 connects to USB for programming
-    else if (incoming >= '1' && incoming <= '7')
-    {
-      int number = incoming - '0';
-
-      if (io.digitalRead(number) == LOW)
-      {
-        Serial.printf("%d high\r\n", number);
-        io.digitalWrite(number, HIGH);
-      }
-      else //if(io.digitalRead() == HIGH)
-      {
-        Serial.printf("%d low\r\n", number);
-        io.digitalWrite(number, LOW);
-      }
-    }
+    
   }
 
 }
