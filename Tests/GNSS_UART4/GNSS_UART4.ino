@@ -82,7 +82,7 @@ void setup()
   }
 
   // Don't set PWRKILL (pin 7) or GNSS reset (pin 5) to low
-  for (int i = 0; i < 7; i++)
+  for (int i = 0; i <= 7; i++)
   {
     if (i == 5 || i == 7)
       io.digitalWrite(i, HIGH);

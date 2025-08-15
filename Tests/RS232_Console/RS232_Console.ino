@@ -42,7 +42,7 @@ void setup()
   Serial.println("RS232 test via 5-pin connector: pin 2 TXD_O (White wire), pin 5 RXD_I (Blue wire)");
 
   //Don't set PWRKILL (pin 7) or GNSS reset (pin 5) to low
-  for (int i = 0; i < 7; i++)
+  for (int i = 0; i <= 7; i++)
   {
     if (i == 5 || i == 7)
       io.digitalWrite(i, HIGH);
