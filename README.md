@@ -3,7 +3,7 @@ SparkPNT FP
 
 [![SparkPNT FP](SparkPNT_FP.png)](https://www.sparkfun.com/sparkpnt-facet-fp)
 
-[*SparkPNT FP Enclosure*](https://www.sparkfun.com/sparkpnt-facet-fp)
+[*SparkPNT FP GNSS Receiver*](https://www.sparkfun.com/sparkpnt-facet-fp)
 
 This repo primarily houses the schematics and technical documentation for the SparkPNT FP enclosure. For the product manual for the various FP models, please see the [RTK Everywhere Product Manual](https://docs.sparkfun.com/SparkFun_RTK_Everywhere_Firmware/). For the open-source firmware, please see the [SparkFun RTK Everywhere Firmware](https://github.com/sparkfun/SparkFun_RTK_Everywhere_Firmware) repo.
 
