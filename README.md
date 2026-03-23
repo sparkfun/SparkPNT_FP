@@ -5,7 +5,7 @@ SparkPNT FP
 
 [*SparkPNT FP GNSS Receiver*](https://www.sparkfun.com/sparkpnt-facet-fp)
 
-This repo primarily houses the schematics and technical documentation for the SparkPNT FP enclosure. For the product manual for the various FP models, please see the [RTK Everywhere Product Manual](https://docs.sparkfun.com/SparkFun_RTK_Everywhere_Firmware/). For the open-source firmware, please see the [SparkFun RTK Everywhere Firmware](https://github.com/sparkfun/SparkFun_RTK_Everywhere_Firmware) repo.
+This repo primarily houses the schematics and technical documentation for the SparkPNT FP enclosure. For the product manual for the various FP models, please see the [RTK Everywhere Product Manual](https://docs.sparkfun.com/SparkFun_RTK_Everywhere_Firmware/). For the open-source firmware, please see the [SparkFun RTK Everywhere Firmware](https://github.com/sparkfun/SparkFun_RTK_Everywhere_Firmware) repo. For more information about the GNSS Flex modules that insert into the FP enclosure see the [SparkFun GNSS Flex System](https://github.com/sparkfun/SparkFun_GNSS_Flex_System) repo.
 
 The Facet FP is high-precision GNSS built for you. We believe users should have total control over the devices they own. These receivers are repairable, user-upgradeable, and use open-source firmware. 
 
