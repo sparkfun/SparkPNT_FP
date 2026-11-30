@@ -58,6 +58,8 @@ void setup()
   pinMode(pin_powerAdapterDetect, INPUT_PULLUP);
 
   pinMode(pin_bluetoothStatusLED, OUTPUT);
+  digitalWrite(pin_bluetoothStatusLED, LOW);
+
   pinMode(pin_gnssStatusLED, OUTPUT);
 
   pinMode(pin_beeper, OUTPUT);
